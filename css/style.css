@@ -1,0 +1,89 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f8f9fa;
+}
+
+.slider-img {
+  height: 450px;
+  object-fit: cover;
+}
+
+.card {
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
+
+footer {
+  margin-top: 50px;
+}
+
+.login-page {
+  background: url('../assets/banner2.jpg') center/cover no-repeat;
+  min-height: 100vh;
+}
+
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.login-card {
+  width: 360px;
+  padding: 30px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+.login-card h3,
+.login-card p {
+  color: #fff;
+}
+
+.login-card input,
+.login-card select {
+  background: rgba(255,255,255,0.85);
+}
+
+/* DASHBOARD BACKGROUND */
+.dashboard-page {
+  background: url('../assets/banner1.jpg') center/cover no-repeat;
+  min-height: 100vh;
+}
+
+.dashboard-overlay {
+  min-height: 100vh;
+  background: rgba(0, 0, 0, 0.45);
+  padding: 40px 0;
+}
+
+/* GLASS CONTAINER */
+.glass-container {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+  color: #fff;
+}
+
+.glass-container h4,
+.glass-container h2,
+.glass-container th {
+  color: #fff;
+}
+
+.glass-container table {
+  color: #fff;
+}

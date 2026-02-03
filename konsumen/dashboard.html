@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Konsumen Dashboard | Hotel Sejahtera</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="dashboard-page" onload="checkAuth('konsumen')">
+
+<nav class="navbar navbar-dark bg-dark">
+  <div class="container">
+    <span class="navbar-brand fw-bold">Dashboard Konsumen</span>
+    <button onclick="logout()" class="btn btn-danger">Logout</button>
+  </div>
+</nav>
+
+<div class="dashboard-overlay">
+  <div class="container">
+    <div class="glass-container">
+
+      <h2 class="mb-4">Selamat Datang, Konsumen</h2>
+
+      <h4>Jenis Kamar</h4>
+      <ul id="kamarKonsumen"></ul>
+
+      <h4 class="mt-4">History Pemesanan</h4>
+      <ul id="history"></ul>
+
+    </div>
+  </div>
+</div>
+
+<script src="../js/data.js"></script>
+<script src="../js/auth.js"></script>
+<script>
+  kamar.forEach(k =>
+    kamarKonsumen.innerHTML +=
+      `<li>${k.nama} - ${k.harga} <button class="btn btn-sm btn-success ms-2">Pesan</button></li>`
+  );
+
+  pemesanan.forEach(p =>
+    history.innerHTML += `<li>${p.kamar} - ${p.pembayaran}</li>`
+  );
+</script>
+
+</body>
+</html>
